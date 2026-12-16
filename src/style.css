@@ -1,0 +1,24 @@
+/* Only rows containing OUR slot contribution gain a second line. No DOM mutation.
+ * The semantic host data attributes are the sole layout compatibility surface. */
+[data-activity-row]:has(.dsmi-controls) { padding-bottom: 24px; }
+[data-activity-row]:has(.dsmi-controls) [data-activity-actions] { position: static; }
+.dsmi-controls { display: inline-flex; align-items: center; }
+.dsmi-model-line {
+  position: absolute;
+  inset-inline-start: 30px;
+  inset-inline-end: 6px;
+  bottom: 4px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 11px;
+  line-height: 18px;
+  pointer-events: none;
+}
+.dsmi-model-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dsmi-model-line .dsmi-retry { pointer-events: auto; margin: 0; height: 18px; width: 24px; }
+.dsmi-controls .dsmi-open { pointer-events: auto; }
+.dsmi-controls button:focus-visible { outline: 2px solid var(--dsw-alias-state-business-primary); outline-offset: 1px; }
+.dsmi-error { position: absolute; inset-inline: 30px 6px; top: 100%; z-index: 2; padding: 4px; background: var(--dsw-alias-background-primary); color: var(--dsw-alias-label-primary); font-size: 12px; }

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "Subagent model info",
+    "description": "Shows provider, actually used model and reasoning effort in the new Session panel's subagent rows, with full details on hover. Preserves status, timing, stop and open-in-sidebar controls. Read-only; never changes model selection. Supports DSH 0.3.0-rc.3."
+  },
+  "used": "Actually used",
+  "pending": "Pending",
+  "provider": "Provider",
+  "model": "Model",
+  "effort": "Reasoning effort",
+  "loading": "Reading model…",
+  "unknown": "No model recorded",
+  "external": "External subagent · no local model record",
+  "error": "Could not read model info",
+  "migration": "Session format upgrade required",
+  "retry": "Retry reading model info",
+  "open": "Open subagent in sidebar",
+  "openError": "Could not open subagent; click the task name to open its session"
+}

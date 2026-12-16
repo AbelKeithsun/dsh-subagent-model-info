@@ -1,0 +1,3 @@
+- insert:
+    - id: subagent-model-info
+      name: '@luziyang2026/dsh-subagent-model-info'
