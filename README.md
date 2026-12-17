@@ -1,5 +1,8 @@
 # DSH subagent model info / 子智能体模型信息
 
+[![npm](https://img.shields.io/npm/v/@luziyang2026/dsh-subagent-model-info.svg)](https://www.npmjs.com/package/@luziyang2026/dsh-subagent-model-info)
+[![license](https://img.shields.io/npm/l/@luziyang2026/dsh-subagent-model-info.svg)](LICENSE)
+
 在 **DSH 0.3.0-rc.3 新版会话面板 → 子智能体列表**中，每个任务名称下面显示：
 
 **`提供商 ID · 模型 ID · 推理强度（有记录时）`**
@@ -8,7 +11,9 @@
 
 ## 安装与使用
 
-在 DSH 插件管理中添加此本地目录，打开会话面板即可。无需配置提供商或密钥。安装会影响当前 profile 下所有会话。
+在 DSH 插件管理中添加此本地目录，或通过 npm 包 `@luziyang2026/dsh-subagent-model-info` 安装，打开会话面板即可。无需配置提供商或密钥。安装会影响当前 profile 下所有会话。
+
+源码仓库：<https://github.com/AbelKeithsun/dsh-subagent-model-info>。
 
 保留宿主任务名称点击导航、状态、耗时、排序、折叠、停止确认及右侧打开子会话的功能。插件替换 `conversation.session.panel.activity.item.actions` 的 `subagents` 条目（优先级 -10；宿主按数字升序选最低值），重建同等的右侧打开按钮，并注册对应 `details` 条目。卸载后宿主原有条目恢复。
 

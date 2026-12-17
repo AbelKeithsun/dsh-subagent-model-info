@@ -4,10 +4,21 @@
   "description": "Provider and actual model information in the DSH Session panel's subagent rows.",
   "type": "module",
   "license": "MIT",
+  "author": "luziyang2026",
+  "keywords": ["dsh", "deepseek-harness", "plugin", "subagent", "model"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbelKeithsun/dsh-subagent-model-info.git"
+  },
+  "homepage": "https://github.com/AbelKeithsun/dsh-subagent-model-info#readme",
+  "bugs": {
+    "url": "https://github.com/AbelKeithsun/dsh-subagent-model-info/issues"
+  },
+  "publishConfig": { "access": "public" },
   "engines": { "dsh": ">=0.3.0-rc.3 <0.4.0-0" },
   "exports": { ".": "./index.js", "./client": "./client.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
   "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
-  "scripts": { "build": "node scripts/build.mjs", "test": "node --test", "check": "npm run build && node --check client.js && npm test" },
+  "scripts": { "build": "node scripts/build.mjs", "prepack": "npm run build", "test": "node --test", "check": "npm run build && node --check client.js && npm test" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-subagent", "@deepseek-ai/dsh-client-ui-session-panel", "@deepseek-ai/dsh-client-ui-sidebar-right"] }
