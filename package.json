@@ -1,6 +1,6 @@
 {
   "name": "@luziyang2026/dsh-subagent-model-info",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Provider and actual model information in the DSH Session panel's subagent rows.",
   "type": "module",
   "license": "MIT",

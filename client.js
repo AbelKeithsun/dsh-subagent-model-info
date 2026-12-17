@@ -144,7 +144,7 @@ return {
     const readModel = id => reader.read(id);
     const openAside = address => ctx.sidebarRight.openResource(sidebarAddress(address), { kind: 'subagentchat', preferNewPane: true });
     ctx.slots.inject('conversation.session.panel.activity.item.actions', () => ctx.slots.register({
-      name: 'conversation.session.panel.activity.item.actions', key: 'subagents', priority: 10, locale: NS,
+      name: 'conversation.session.panel.activity.item.actions', key: 'subagents', priority: -10, locale: NS,
       inject: () => ({ readModel, openAside }),
     }, ModelRow));
     ctx.slots.inject('conversation.session.panel.activity.item.details', () => ctx.slots.register({
